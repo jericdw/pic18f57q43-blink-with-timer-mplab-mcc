@@ -1,0 +1,12 @@
+{
+    "recommendations": [
+        "Microchip.mplab-extension-pack",
+        "Microchip.mplab-extensions-core",
+        "Microchip.mplab-code-configurator",
+        "Microchip.toolchains",
+        "Microchip.runcmake",
+        "Microchip.mplab-core-da",
+        "Microchip.mplabx-importer",
+        "Microchip.mplab-data-visualizer"
+    ]
+}
