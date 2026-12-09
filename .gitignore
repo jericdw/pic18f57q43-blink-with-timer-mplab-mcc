@@ -1,6 +1,11 @@
-# Untracked files in MPLABX projects
+# MPLAB for VS Code / CMake build output
+out/
+cmake/
+_build/
+build/
+dist/
+**/.generated_files/
+
+# Legacy MPLAB X build output
 /**/build/*
-/**/nbproject/*
-!/**/nbproject/*.xml
 /**/dist/*
-/**/.generated_files/*

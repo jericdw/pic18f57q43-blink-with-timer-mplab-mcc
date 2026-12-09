@@ -7,24 +7,24 @@
         "version": "1.0.0",
         "displayName": "LED Blink using Timer",
         "projectName": "pic18f57q43-blink-with-timer-mplab-mcc",
-        "shortDescription": "This example uses the MCC Melody Library to show how to configure TMR0 in interrupt mode to toggle an LED using the PIC18F57Q43 Curiosity Nano devleopment kit. Works with MPLAB X or MPLAB XPRESS IDE.",
+        "shortDescription": "Blink the PIC18F57Q43 Curiosity Nano LED from a TMR0 period-match interrupt. Project file is .vscode/pic18f57q43-blink-with-timer.mplab.json for MPLAB extensions in VS Code.",
         "ide": {
-            "name": "MPLAB X",
-            "semverRange": ">=5.45.0"
+            "name": "MPLAB for VS Code",
+            "semverRange": ">=1.2.9"
         },
         "compiler": [
             {
                 "name": "XC8",
-                "semverRange": "^2.31.0"
+                "semverRange": ">=4.0.0"
             }
         ],
         "dfp": {
             "name": "PIC18F-Q_DFP",
-            "semverRange": "^1.9.175"
+            "semverRange": ">=1.31.492"
         },
         "configurator": {
-            "name": "MCC",
-            "semverRange": ">=4.1.0"
+            "name": "MCC Melody",
+            "semverRange": ">=2.10.1"
         },
         "device": {
             "metaDataVersion": "1.0.0",
